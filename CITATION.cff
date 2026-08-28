@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite this repository. The citation can be
+  updated to the associated article after publication.
+title: >-
+  On-chip Programmable All-optical Diffractive Processor with Scattering
+  Enhancement
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Jialong
+date-released: 2026-08-28
+license: MIT
+repository-code: >-
+  https://github.com/JiaLong-Zhang/Article-On-chip-Programmable-All-optical-Diffractive-Processor-with-Scattering-Enhancement

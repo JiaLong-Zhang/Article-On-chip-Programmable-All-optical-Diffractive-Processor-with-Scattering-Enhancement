@@ -1,0 +1,32 @@
+# MATLAB autosave and editor backup files
+*.asv
+*.m~
+*.autosave
+
+# MATLAB-generated build artifacts
+slprj/
+codegen/
+*.mexw64
+*.mexa64
+*.mexmaci64
+
+# Generated logs, figures, and local profiling data
+*.log
+*.fig
+*.prf
+random_input_chip_propagation.png
+
+# IDE settings
+.idea/
+.vscode/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep the bundled datasets and precomputed MAT result files tracked.
+!Physical-model/MNIST.mat
+!The-parameter-limited-FCNN/MNIST.mat
+!Physical-model/results_gpu/*.mat
+!The-parameter-limited-FCNN/result/*.mat
