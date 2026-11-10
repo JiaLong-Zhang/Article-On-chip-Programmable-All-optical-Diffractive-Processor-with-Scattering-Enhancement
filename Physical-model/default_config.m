@@ -11,7 +11,7 @@ cfg.compute.gpu_index = 1;               % GPU device index
 cfg.compute.precision = 'single';        % Use single on GPU; use double for validation
 
 %% Global parameters
-cfg.random_seed = 20260808;
+cfg.random_seed = 20260807;
 cfg.wavelength = 1.55 * um;
 cfg.slab_effective_index = 2.8478;        % Match the reference propagation model at 1.55 um
 cfg.cladding_refractive_index = 1.44;     % Index used by the reference width correction
