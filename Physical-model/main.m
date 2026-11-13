@@ -1,13 +1,13 @@
 clear;
 clc;
 close all;
-for i = 10
+for i = 1
     % Run the same two principal cases as the original main program.
     base_cfg = default_config();
     base_cfg.thermal.num_columns = i;
     base_cfg.file_name = sprintf('%d_%d_MNIST_four_hard_boundary', ...
         base_cfg.thermal.num_rows, base_cfg.thermal.num_columns);
-    
+
     cfg_with_scatter = base_cfg;
     comparison.with_scatter = run_training_case(cfg_with_scatter, 'withscatter');
 

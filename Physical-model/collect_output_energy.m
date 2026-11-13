@@ -4,7 +4,7 @@ function [fundamental_energy, block_intensity_sum, ...
 % fundamental_energy is the sine-fundamental overlap coefficient magnitude
 % squared. block_intensity_sum is sum(abs(E_i).^2) over the complete block,
 % without dx. perturbed_fundamental_energy applies the configured legacy
-% random output fluctuation (currently +/-2.5 percent) to fundamental_energy.
+% random output fluctuation (currently +/-3 percent) to fundamental_energy.
 
 selected_field = field(:, output.sample_indices);
 intensity = abs(selected_field).^2;

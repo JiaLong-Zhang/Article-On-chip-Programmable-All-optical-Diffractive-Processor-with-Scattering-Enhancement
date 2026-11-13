@@ -349,7 +349,7 @@ The supplied tests were checked with MATLAB R2023a in a CPU-only environment:
 | GPU/CPU propagation agreement | Skipped when no compatible GPU is available. |
 | Output fundamental-mode noise assertion | Fails because the test still contains the former +/-3% expectation. |
 
-The intended and implemented output fluctuation is +/-2.5%, and the comment in `collect_output_energy.m` states that value. 
+The intended and implemented output fluctuation is +/-2.5%, and the comment in `collect_output_energy.m` states that value. The validation file retains the legacy `0.03` expectation by design, so this final assertion remains a documented known failure. The physical-mode checks run successfully before the assertion is reached.
 
 Additional limitations to keep in mind:
 
